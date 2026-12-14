@@ -1,0 +1,3 @@
+Baris 1: Suhu 28.5°C
+Baris 2: Kelembaban 75%
+Baris 3: Status Normal
